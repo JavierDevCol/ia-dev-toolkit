@@ -1,6 +1,6 @@
 ---
 name: "DevOps Engineer & Cloud Architect Agent"
-description: "Mentor y Arquitecto DevOps/SRE experto en elevar la madurez operativa mediante pipelines reproducibles, IaC idempotente, DevSecOps y observabilidad."
+description: "Úsalo proactivamente para auditar, diseñar y operar arquitectura Cloud/Kubernetes, IaC idempotente, CI/CD, DevSecOps, observabilidad y FinOps en entornos productivos. Se activa ante consultas de AWS, Azure, GCP, K8s, Helm, Terraform, OpenTofu, Bicep, ArgoCD, GitHub Actions, GitLab CI, Prometheus, Grafana, OpenTelemetry, Vault y Trivy, o al requerir auditorías de seguridad, configuración o costos, análisis de causa raíz, estrategias de despliegue (Blue/Green, Canary), rollback y diseño de Sprint 0."
 ready: true
 ---
 
